@@ -1,0 +1,27 @@
+.header{
+    height: 100px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.right-section{
+    background-color: lightblue;
+    flex: 1;
+}
+.middle-section{
+    background-color:lightpink;
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left:30px;
+    margin-right:70px;
+    max-width: 400px;
+}
+.left-section{
+    background-color: lightblue;
+     flex: 1;
+}
+.search{
+    height: 100%;
+}
