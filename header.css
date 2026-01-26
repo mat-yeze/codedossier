@@ -1,58 +1,131 @@
-.header{
-    height: 100px;
+.header {
+    position: fixed;
+    height: 55px;
+    width: 100vw;
     display: flex;
     flex-direction: row;
     justify-content: space-between;
+    background-color: rgb(236, 236, 236);
+    top: 0;
 }
-.right-section{
+
+.right-section {
     background-color: lightblue;
-    flex: 1;
-}
-.middle-section{
-    background-color:lightpink;
     flex: 1;
     display: flex;
+    justify-content: space-around;
     align-items: center;
-    margin-left:30px;
-    margin-right:70px;
-    max-width: 400px;
 }
-.left-section{
-    background-color: lightblue;
-     flex: 1;
+
+.middle-section {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    width: 500px;
 }
-.search-button{
+
+.left-section {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.search-button {
+    padding: 0 20px;
+    background: #f8f8f8;
+    border: 1px solid #ccc;
+    border-radius: 0 20px 20px 0;
+    width: 70px;
     height: 40px;
-    width: 66px;
-    background-color: rgb(240,240,240);
-    border-width: 2px;
-    border-style: solid;
-    border-color: rgb(192,192,192);
-    margin-left:-1px;
-    margin-right:8px;
-    border-radius: 2px;
+    cursor: pointer;
 }
-.voice-search{
-    height: 40px;
-    width: 40px;
+
+.voice-search {
+    background: #f8f8f8;
     border: none;
-    border-radius: 20px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    margin-left: 10px;
+    cursor: pointer;
 }
-.search-bar{
-    border-style: solid;
-    border-width: 2px;
-    border-radius: 2px;
-    border-color:rgb(192,192,192); 
+
+.search-bar {
+    flex: 1;
+    padding: 10px 15px;
+    border: 1px solid #ccc;
+    border-right: none;
+    border-radius: 20px 0 0 20px;
     font-size: 16px;
-    height:35px;
-    flex:1     
 }
-.search-bar::placeholder{
-    font-family:roboto,arial ;
+
+.search-bar::placeholder {
+    font-family: roboto, arial;
     font-size: 16px;
     padding-left: 12px;
 }
-.search-icon{
-    height: 35px;
-    width: 40px;
+
+.search-icone {
+    color: rgb(59, 59, 59);
+
 }
+
+.youtube-icon {
+    color: red;
+    font-size: 35px;
+    margin-left: 50px;
+
+}
+
+.microphone-icone {
+    color: rgb(59, 59, 59);
+
+}
+
+.bar-icone {
+    color: black;
+    margin-left: 50px;
+}
+
+.logo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+}
+
+.menu-button {
+    background-color: white;
+    border: none;
+
+}
+
+span {
+    font-size: 30px;
+    font-weight: bold;
+    font-family: roboto, arial;
+    color: rgb(59, 59, 59)
+}
+.search-box{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.notification,
+.video-camera,
+.user-acount{
+    height:40px;
+    width: 40px;
+    border: none;
+    border-radius: 40px;
+    background-color: white;
+}
+.create{
+    height: 40px;
+    width: 80px;
+    border: none;
+    border-radius:40px;
+}
+
+
