@@ -5,16 +5,22 @@
     display: flex;
     flex-direction: row;
     justify-content: space-between;
-    background-color: rgb(236, 236, 236);
+    background-color: white;
     top: 0;
+    left: 0;
+    right: 0;
+    border-bottom-color:rgb(230, 230, 230);
+    border-bottom-style: solid;
+    border-bottom-width: 1px;
 }
 
 .right-section {
-    background-color: lightblue;
     flex: 1;
     display: flex;
-    justify-content: space-around;
+    justify-content:space-around;
     align-items: center;
+    margin-right:20px;
+    flex-shrink: 0;
 }
 
 .middle-section {
@@ -85,7 +91,7 @@
 
 .bar-icone {
     color: black;
-    margin-left: 50px;
+    margin-left: 60px;
 }
 
 .logo {
@@ -98,7 +104,6 @@
 .menu-button {
     background-color: white;
     border: none;
-
 }
 
 span {
@@ -113,19 +118,26 @@ span {
     align-items: center;
 }
 .notification,
-.video-camera,
-.user-acount{
+.video-camera{
     height:40px;
     width: 40px;
     border: none;
     border-radius: 40px;
-    background-color: white;
+    background-color: rgb(211, 211, 211);
 }
 .create{
     height: 40px;
     width: 80px;
     border: none;
     border-radius:40px;
+    background-color: rgb(211, 211, 211);
 }
-
+.user-acount{
+    height:40px;
+    width: 40px;
+    border: none;
+    border-radius: 40px;
+    background-color: rgb(218, 218, 218);
+    
+}
 
